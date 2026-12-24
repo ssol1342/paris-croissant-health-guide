@@ -1,9 +1,9 @@
 {
   "brand": "PARIS CROISSANT · 안전보건팀",
   "title": "근로자 건강관리 안내",
-  "intro": "건강한 일상, 안전한 일터\n건강진단 결과에 따른 질환별 관리 방법을 확인해 주세요.",
+  "intro": "건강한 일상, 안전한 일터를 위한 건강관리 안내 사이트 입니다.\n\n건강진단 결과에 따른 질환별 관리 방법을 확인한 후\n★맨 아래 [안내확인완료] 설문지 응답을 완료해주세요★",
   "color": "#153e35",
-  "font": 16,
+  "font": 22,
   "logo": "",
   "form": "https://docs.google.com/forms/d/1jIVOTmLn3uCKrhKQi240T2zJVs959Cgm-c2tYhdIw40/edit",
   "items": [
